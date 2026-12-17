@@ -1,0 +1,33 @@
+{
+  "experiment_id": "exp_arabic_baseline_01",
+  "title": "Arabic Approximate Matching Controlled Benchmark",
+  "description": null,
+  "dataset_id": "shiberu_arabic_word_freq_3c89e18a",
+  "algorithms": [
+    "bk_tree",
+    "symspell",
+    "trie_levenshtein"
+  ],
+  "distance_metric": "levenshtein",
+  "max_edit_distance": 2,
+  "top_k": 5,
+  "symspell_prefix_length": 7,
+  "warmup_runs": 2,
+  "measured_trials": 5,
+  "size_preset": "full",
+  "dictionary_size_cap": null,
+  "query_source": "auto",
+  "query_limit": 250,
+  "random_seed": 42,
+  "normalize_query": true,
+  "normalization_profile": {
+    "unicode_normalization": "NFC",
+    "normalize_alif": true,
+    "normalize_alif_maqsura": true,
+    "normalize_ta_marbuta": false,
+    "strip_diacritics": true,
+    "strip_tatweel": true,
+    "normalize_whitespace": true
+  },
+  "run_bk_tree_damerau_ablation": false
+}

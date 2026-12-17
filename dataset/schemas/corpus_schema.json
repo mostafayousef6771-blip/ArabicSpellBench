@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ArabicSpellBenchDatasetManifest",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "dataset_name",
+    "original_filename",
+    "upload_timestamp",
+    "original_file_hash",
+    "total_records",
+    "valid_records",
+    "invalid_records",
+    "unique_words",
+    "language",
+    "encoding",
+    "processing_config"
+  ],
+  "properties": {
+    "dataset_id": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{2,63}$" },
+    "dataset_name": { "type": "string", "minLength": 1 },
+    "original_filename": { "type": "string", "minLength": 1 },
+    "source_name": { "type": ["string", "null"] },
+    "source_url": { "type": ["string", "null"] },
+    "license_info": { "type": ["string", "null"] },
+    "upload_timestamp": { "type": "string", "format": "date-time" },
+    "original_file_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "total_records": { "type": "integer", "minimum": 0 },
+    "valid_records": { "type": "integer", "minimum": 0 },
+    "invalid_records": { "type": "integer", "minimum": 0 },
+    "unique_words": { "type": "integer", "minimum": 0 },
+    "language": { "type": "string", "const": "ar" },
+    "encoding": { "type": "string", "const": "utf-8" }
+  }
+}

@@ -1,0 +1,60 @@
+# Node / Frontend
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# Python / Backend / Analysis
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# C++ / CMake Engine
+cpp_engine/build/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# Large Experiment Artifacts (keep structure via .gitkeep)
+results/raw/*
+!results/raw/.gitkeep
+results/processed/*
+!results/processed/.gitkeep
+results/figures/*
+!results/figures/.gitkeep
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+dataset/manifests/*
+!dataset/manifests/.gitkeep
+dataset/synthetic_errors/*
+!dataset/synthetic_errors/.gitkeep
+dataset/splits/*
+!dataset/splits/.gitkeep
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+.env*
+!.env.example

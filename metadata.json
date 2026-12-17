@@ -1,0 +1,6 @@
+{
+  "name": "ArabicSpellBench",
+  "description": "Scientific benchmarking platform for Arabic approximate string matching algorithms: BK-Tree, SymSpell, and Trie with Levenshtein Automaton.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

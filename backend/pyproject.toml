@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-spell-bench-backend"
+version = "0.1.0"
+description = "FastAPI orchestration backend and scientific data contracts for ArabicSpellBench."
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115.0,<1.0.0",
+  "uvicorn[standard]>=0.32.0,<1.0.0",
+  "python-multipart>=0.0.12,<1.0.0",
+  "pydantic>=2.9.0,<3.0.0",
+  "pydantic-settings>=2.6.0,<3.0.0",
+  "python-dotenv>=1.0.1,<2.0.0",
+  "pandas>=2.2.0,<3.0.0",
+  "numpy>=1.26.0,<3.0.0",
+  "scipy>=1.13.0,<2.0.0",
+  "matplotlib>=3.9.0,<4.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["../tests/backend"]
+pythonpath = [".."]

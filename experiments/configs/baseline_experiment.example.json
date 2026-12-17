@@ -1,0 +1,19 @@
+{
+  "experiment_id": "exp_template_baseline_v1",
+  "title": "Baseline Arabic Approximate Matching Comparison (Template)",
+  "description": "Configuration template for comparing BK-Tree, SymSpell, and Trie + Levenshtein Automaton. Supply a real dataset manifest before running.",
+  "algorithms": ["bk_tree", "symspell", "trie_levenshtein"],
+  "max_edit_distance": 2,
+  "distance_metric": "levenshtein",
+  "top_k": 5,
+  "warmup_runs": 2,
+  "measured_trials": 5,
+  "random_seed": 42,
+  "normalization_profile": {
+    "normalize_alif": true,
+    "normalize_alif_maqsura": true,
+    "normalize_ta_marbuta": false,
+    "strip_diacritics": true,
+    "strip_tatweel": true
+  }
+}
